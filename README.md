@@ -3,13 +3,13 @@ I'm Petr, an indie developer in the Czech Republic. These are the four things I'
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://justread.app"><img src="images/justread.jpg" alt="justRead on iPhone: the home screen, the library and a book with highlights"></a>
+      <a href="https://justread.app"><img src="images/justread.jpg" alt="justRead on three devices: an audiobook on iPhone, Alice in Wonderland on iPad and the library on a MacBook"></a>
       <h3><a href="https://justread.app">justRead</a></h3>
-      <p>An EPUB, PDF, comic and audiobook reader for iPhone and iPad.</p>
+      <p>An EPUB, PDF, comic and audiobook reader for iPhone, iPad and Mac.</p>
       <p><a href="https://justread.app">Website</a> · <a href="https://apps.apple.com/app/apple-store/id6757948605?pt=128143318&amp;ct=github&amp;mt=8">App Store</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://negativesplits.app"><img src="images/negative-splits.jpg" alt="Negative Splits on the Mac: a heatmap of a year of runs"></a>
+      <a href="https://negativesplits.app"><img src="images/negative-splits.jpg" alt="Negative Splits: a half marathon on the map with its splits and heart rate on a MacBook, and the same run on iPhone"></a>
       <h3><a href="https://negativesplits.app">Negative Splits</a></h3>
       <p>Every run your Apple Watch has recorded, on your Mac, with what helps you and what costs you, and a coach. Coming soon to Mac and iPhone.</p>
       <p><a href="https://negativesplits.app">Website</a></p>
@@ -23,10 +23,11 @@ I'm Petr, an indie developer in the Czech Republic. These are the four things I'
       <p><a href="https://votefirst.app">Website</a> · <a href="https://github.com/votefirst-app/votefirst-swift">Swift package</a></p>
     </td>
     <td width="50%" valign="top">
-      <img src="images/voxel-racing.jpg" alt="Voxel Racing: a car on a real Czech road in autumn">
-      <h3>Voxel Racing</h3>
-      <p>A racing game set in the real Czech Republic, written in Rust and Bevy. It's early, so far you can drive about 10 x 10 km around Bukovany u Kyjova. Website coming soon.</p>
-      <p><sub>Still from a video, rendered offline. Data: © OpenStreetMap contributors (ODbL), ČÚZK, 2025 (CC BY 4.0, adapted), Copernicus DEM, ESA WorldCover 2021 (CC BY 4.0, adapted).</sub></p>
+      <a href="https://voxelracing.com"><img src="images/voxel-racing.jpg" alt="Voxel Racing: a Porsche 911 on the road from Bukovany to Kyjov in July, between sunflowers and wheat"></a>
+      <h3><a href="https://voxelracing.com">Voxel Racing</a></h3>
+      <p>A racing game set in the real Czech Republic, written in Rust and Bevy. It's early, so far you can drive about 10 x 10 km around Bukovany u Kyjova.</p>
+      <p><a href="https://voxelracing.com">Website</a></p>
+      <p><sub>Screenshot from the game, December 2026. Data: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL), ČÚZK DMR 5G, Ortofoto, DMP OK 2025 and RÚIAN 2026 (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, adapted), Copernicus DEM, Copernicus Land Monitoring Service, ESA WorldCover 2021, Bonannella et al. 2022 and AOPK ČR (CC BY 4.0, adapted), LPIS, MZe / SZIF. Car: <a href="https://sketchfab.com/3d-models/porsche-911-with-interior-877b1bc1739f4a2bb65d62fd7ffd9f75">Porsche 911 with interior</a> by n.brizitskaya (CC BY 4.0, adapted).</sub></p>
     </td>
   </tr>
 </table>
